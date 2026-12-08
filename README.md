@@ -59,3 +59,5 @@ cmake --build build --config Release --target animate
 ```
 
 <p align="center"><img src="docs/img/footer.png" width="760" alt="animate"></p>
+
+<p align="center"><sub>Source: MIT licence, in <a href="https://github.com/Frostn1/frostmod">Frostn1/frostmod</a>. Release binaries are code-signed by Creste LLC.</sub></p>
